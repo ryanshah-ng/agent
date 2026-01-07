@@ -1,0 +1,6 @@
+gunicorn
+streamlit
+agno
+dotenv
+firecrawl
+pydantic
